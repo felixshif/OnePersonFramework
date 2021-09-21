@@ -1,0 +1,14 @@
+{
+  "title": "Web2 Experiments",
+  "description": "Dashboard helpers for a solo builder maintaining traditional services.",
+  "milestones": [
+    "Define the helper CLI that prints feature status",
+    "Sketch out running notes for Playwright smoke suites",
+    "Plan a small async sync job that keeps user metrics fresh"
+  ],
+  "resources": {
+    "docs": ["docs/roadmap.md", "docs/weekly_log.md"],
+    "stack": ["Flask", "Postgres", "Redis"],
+    "notes": "notes also include manual data entry to seem handcrafted"
+  }
+}

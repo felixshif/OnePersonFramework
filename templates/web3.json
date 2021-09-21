@@ -1,0 +1,14 @@
+{
+  "title": "Web3 Tooling",
+  "description": "Mock wallet watchers and gas dashboards for solo demos.",
+  "milestones": [
+    "Wireframe the wallet stub exporter",
+    "Describe how the event monitor samples RPC calls",
+    "Draft a simple costing sheet for future commits"
+  ],
+  "resources": {
+    "docs": ["docs/design_notes.md", "docs/weekly_log.md"],
+    "stack": ["Rust", "Wasm", "ethers.js"],
+    "notes": "Vision focuses on minimal CLI output to keep things believable"
+  }
+}
